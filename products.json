@@ -218,5 +218,115 @@
     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF1785800&pageKey=7708669850&itemId=25231621402&vendorItemId=81919567997&traceid=V0-113-e69de6af89e106db&pt=0&slot=6",
     "isRocket": true,
     "updatedAt": "2026-12-17"
+  },
+  {
+    "no": 21,
+    "productId": 8272889813,
+    "category": "생활용품",
+    "name": "퍼기 유아용 자기주도 이유식 긴팔형 턱받이",
+    "price": 21900.0,
+    "image": "https://t1c.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/2024/07/24/17/4/889dee2f-859a-411d-b61e-67a129140246.jpg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF1785800&pageKey=8272889813&itemId=23623456878&vendorItemId=90784175018&traceid=V0-113-693b417e2731573c&pt=0&slot=19",
+    "isRocket": true,
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "no": 22,
+    "productId": 4697181411,
+    "category": "식품",
+    "name": "국내산 애호박",
+    "price": 2930.0,
+    "image": "https://t3a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/438319943630087-5f42d558-1a49-4634-8dcc-cfe7ba66a482.jpg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF1785800&pageKey=4697181411&itemId=5911958981&vendorItemId=73210037770&traceid=V0-113-09aac9415860b061&pt=0&slot=1",
+    "isRocket": true,
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "no": 23,
+    "productId": 1074470755,
+    "category": "식품",
+    "name": "국내산 양파",
+    "price": 3600.0,
+    "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1729902560488915-32b55f7e-10fe-43de-bc99-c68510085f87.jpg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF1785800&pageKey=1074470755&itemId=2573048645&vendorItemId=70565380605&traceid=V0-113-faa1a5ef3bec40bf&pt=0&slot=2",
+    "isRocket": true,
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "no": 24,
+    "productId": 9725928327,
+    "category": "식품",
+    "name": "제주삼다수 그린 무라벨",
+    "price": 6450.0,
+    "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/71396698621347-6ec50130-40d6-4d15-b9be-f5d67c513650.jpg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF1785800&pageKey=9725928327&itemId=29105043162&vendorItemId=86430112499&traceid=V0-113-586f4f926c107687&pt=0&slot=5",
+    "isRocket": true,
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "no": 25,
+    "productId": 1232968322,
+    "category": "식품",
+    "name": "곰곰 신선한 1A 우유",
+    "price": 3690.0,
+    "image": "https://thumbnail8.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/233351842351776-df7a26c5-d4b8-4870-8646-5751ecddce86.jpg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF1785800&pageKey=1232968322&itemId=2189623987&vendorItemId=70187605147&traceid=V0-113-1fc5b0b4f277ae56&pt=0&slot=8",
+    "isRocket": true,
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "no": 26,
+    "productId": 6734473196,
+    "category": "식품",
+    "name": "로켓프레시 국내산 양파(소)",
+    "price": 2380.0,
+    "image": "https://t5a.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/5991516812364319-46e76407-bb28-4c97-bcc2-028d446ef87b.jpg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF1785800&pageKey=6734473196&itemId=15701115744&vendorItemId=82915645045&traceid=V0-113-0354d90c02ccfa58&pt=0&slot=10",
+    "isRocket": true,
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "no": 27,
+    "productId": 7548941405,
+    "category": "식품",
+    "name": "[로켓프레시] 국내산 깐마늘",
+    "price": 1680.0,
+    "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1245521295790002-ba376a2f-873c-467a-937e-2d49dbbb8273.jpg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF1785800&pageKey=7548941405&itemId=19861765205&vendorItemId=86962702565&traceid=V0-113-dc2bef9c7b7d5f43&pt=0&slot=11",
+    "isRocket": true,
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "no": 28,
+    "productId": 130180788,
+    "category": "식품",
+    "name": "서울우유 목장의 신선함이 살아있는 우유",
+    "price": 3560.0,
+    "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/167909280387975-44c1164a-31e4-4a7c-811c-8001f01d1366.jpg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF1785800&pageKey=130180788&itemId=383114021&vendorItemId=3930089568&traceid=V0-113-03a9507926a4c52a&pt=0&slot=12",
+    "isRocket": true,
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "no": 29,
+    "productId": 1275124832,
+    "category": "식품",
+    "name": "곰곰 아삭한 콩나물",
+    "price": 1090.0,
+    "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/1052513687379823-df863522-e52c-4f82-8cc7-7a6af214e231.jpg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF1785800&pageKey=1275124832&itemId=2281054168&vendorItemId=70278175584&traceid=V0-113-ce2ea187b7556c63&pt=0&slot=13",
+    "isRocket": true,
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "no": 30,
+    "productId": 9225706227,
+    "category": "식품",
+    "name": "[로켓프레시] 귤탐 당도선별 11Brix 감귤",
+    "price": 11200.0,
+    "image": "https://thumbnail2.coupangcdn.com/thumbnails/remote/512x512ex/image/retail/images/794109263576664-2ba8b398-7d86-4899-8769-06cf38ce61ba.jpg",
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF1785800&pageKey=9225706227&itemId=16349390568&vendorItemId=82703198400&traceid=V0-113-c862dbddf45ccaab&pt=0&slot=14",
+    "isRocket": true,
+    "updatedAt": "2026-12-18"
   }
 ]
