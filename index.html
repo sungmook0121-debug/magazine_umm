@@ -13,8 +13,8 @@
       <div class="w-16 h-16 mx-auto mb-2 rounded-full bg-neutral-900 text-white flex items-center justify-center text-xl font-bold">
         PICK
       </div>
-      <h1 class="text-lg font-bold">오늘의 3만원 이하 꿀템</h1>
-      <p class="text-xs text-neutral-500 mt-1">스레드에서 본 번호를 검색해 보세요</p>
+      <h1 class="text-lg font-bold">오늘의 꿀템</h1>
+      <p class="text-xs text-neutral-500 mt-1">스레드에 올린 상품이 맨 위에 있어요. 번호로도 검색해 보세요</p>
     </header>
 
     <!-- 대가성 문구 (필수) -->
@@ -45,7 +45,17 @@
       try {
         const res = await fetch('./products.json?t=' + Date.now());
         const data = await res.json();
-        allProducts = data.sort((a, b) => b.no - a.no); // 최신 번호가 맨 위로
+        // 스레드에 올린 상품을 게시일 최신순으로 맨 위에, 나머지는 최신 번호순으로
+        allProducts = data.sort((a, b) => {
+          const aPosted = a.posted ? 1 : 0;
+          const bPosted = b.posted ? 1 : 0;
+          if (aPosted !== bPosted) return bPosted - aPosted;
+          if (aPosted && bPosted) {
+            const byDate = String(b.postedAt || '').localeCompare(String(a.postedAt || ''));
+            if (byDate !== 0) return byDate;
+          }
+          return b.no - a.no;
+        });
         renderCategories();
         renderList();
       } catch (e) {
@@ -87,11 +97,12 @@
 
       listEl.innerHTML = filtered.map(p => `
         <a href="${p.url}" target="_blank" rel="noopener noreferrer"
-          class="flex items-center gap-3 p-3 bg-white rounded-2xl border border-neutral-100 shadow-sm hover:border-neutral-300 transition">
+          class="flex items-center gap-3 p-3 bg-white rounded-2xl border ${p.posted ? 'border-neutral-900' : 'border-neutral-100'} shadow-sm hover:border-neutral-300 transition">
           <img src="${p.image}" alt="${p.name}" class="w-16 h-16 rounded-xl object-cover bg-neutral-100 shrink-0" />
           <div class="min-w-0 flex-1">
             <div class="flex items-center gap-1.5 mb-0.5">
               <span class="px-1.5 py-0.5 text-[11px] font-bold bg-neutral-900 text-white rounded">#${p.no}</span>
+              ${p.posted ? '<span class="px-1.5 py-0.5 text-[10px] font-bold bg-red-500 text-white rounded">스레드 게시</span>' : ''}
               <span class="text-[11px] text-neutral-400">${p.category}</span>
               ${p.isRocket ? '<span class="text-[10px] font-semibold text-blue-600">로켓배송</span>' : ''}
             </div>
